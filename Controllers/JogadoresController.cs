@@ -7,6 +7,8 @@ using System.Threading.Tasks;
 using CopaHAS.Models;
 using Microsoft.AspNetCore.Mvc;
 
+// Teste comentário commit 2 
+
 namespace CopaHAS.Controllers
 {
     [ApiController]
