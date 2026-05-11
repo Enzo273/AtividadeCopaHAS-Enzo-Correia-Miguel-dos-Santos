@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\3AI\\PAM-II\\aula10\\CopaHAS\\AtividadeCopaHAS-Enzo-Correia-Miguel-dos-Santos\\CopaHAS.csproj": {}
+    "D:\\3AI\\PAM-II\\Aula12\\CopaHAS\\CopaHAS.csproj": {}
   },
   "projects": {
-    "D:\\3AI\\PAM-II\\aula10\\CopaHAS\\AtividadeCopaHAS-Enzo-Correia-Miguel-dos-Santos\\CopaHAS.csproj": {
+    "D:\\3AI\\PAM-II\\Aula12\\CopaHAS\\CopaHAS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\3AI\\PAM-II\\aula10\\CopaHAS\\AtividadeCopaHAS-Enzo-Correia-Miguel-dos-Santos\\CopaHAS.csproj",
+        "projectUniqueName": "D:\\3AI\\PAM-II\\Aula12\\CopaHAS\\CopaHAS.csproj",
         "projectName": "CopaHAS",
-        "projectPath": "D:\\3AI\\PAM-II\\aula10\\CopaHAS\\AtividadeCopaHAS-Enzo-Correia-Miguel-dos-Santos\\CopaHAS.csproj",
+        "projectPath": "D:\\3AI\\PAM-II\\Aula12\\CopaHAS\\CopaHAS.csproj",
         "packagesPath": "D:\\NUGET_PACKAGES",
-        "outputPath": "D:\\3AI\\PAM-II\\aula10\\CopaHAS\\AtividadeCopaHAS-Enzo-Correia-Miguel-dos-Santos\\obj\\",
+        "outputPath": "D:\\3AI\\PAM-II\\Aula12\\CopaHAS\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "7aRCRX/bUKk=",
+  "dgSpecHash": "HMLEb5ePnto=",
   "success": true,
-  "projectFilePath": "D:\\3AI\\PAM-II\\aula10\\CopaHAS\\AtividadeCopaHAS-Enzo-Correia-Miguel-dos-Santos\\CopaHAS.csproj",
+  "projectFilePath": "D:\\3AI\\PAM-II\\Aula12\\CopaHAS\\CopaHAS.csproj",
   "expectedPackageFiles": [
     "D:\\NUGET_PACKAGES\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
     "D:\\NUGET_PACKAGES\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"

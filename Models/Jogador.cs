@@ -19,5 +19,6 @@ namespace CopaHAS.Models
         public int SeleçãoId { get; set; }
         
         public StatusJogador Status { get; set; }
+        public Selecao SelecaoIdNavegacao { get; set; }
     }
 }
